@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Devesh | Portfolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="icon" type="image/x-icon" href="./assets/images/devesh.ico">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+  <body class="light">
+    <div id="theme-overlay"></div>
+        
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+      <div class="container">
+        <h1 class="logo">Devesh.</h1>
+        <nav>
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+            <span class="icon">🌙</span>
+          </button>
+
+          <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+
+        </div>
+
+      </div>
+    </header>
+
+      <!-- ===== NAME ===== -->
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Hi, I'm Devesh Ratan 👋</h2>
+        <p class="subtitle">Curious by nature, consistent by choice 🌱👨‍💻</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section fade-section">
+      <div class="container about">
+        <div class="about-text">
+          <h2>About Me</h2>
+            <p>
+              I didn’t start my journey chasing titles or buzzwords.
+              I started with curiosity, about how things work, why they break,
+              and how thoughtful solutions can make a real difference.
+              <br>
+              Over time, this curiosity became a habit of building, fixing,
+              and refining things, not just to learn, but to create value
+              through clarity and intent.
+            </p>
+            <p>
+              <strong> I believe good software isn’t just written.
+              It’s understood, questioned, and improved 
+              with patience, responsibility, and a mindset
+              focused on progress every single day. </strong>
+            </p>
+        </div>
+
+        <div class="about-highlight">
+          <div class="highlight-box">
+            <h3>💡 Problem Solver</h3>
+            <p>I focus on clarity, performance, and real impact.</p>
+          </div>
+          <div class="highlight-box">
+            <h3>⚙️ Automation Mindset</h3>
+            <p>I write code once so humans don’t have to do the same thing twice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="section fade-section">
+      <div class="container">
+        <h2 class="section-title">Skills & Tech Stack</h2>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <h3>Frontend</h3>
+                <div class="skills-icons">
+                  <div class="skill">
+                    <i class="devicon-html5-plain colored"></i>
+                    <span>HTML5</span>
+                  </div>
+                  <div class="skill">
+                    <i class="devicon-css3-plain colored"></i>
+                    <span>CSS3</span>
+                  </div>
+                  <div class="skill">
+                    <i class="devicon-javascript-plain colored"></i>
+                    <span>JavaScript</span>
+                  </div>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+              <h3>Backend / Database</h3>
+                <div class="skills-icons">
+                  <div class="skill">
+                    <i class="devicon-java-plain colored"></i>
+                    <span>JAVA</span>
+                  </div>
+                  <div class="skill">
+                    <i class="devicon-mysql-plain colored"></i>
+                    <span>SQL</span>
+                  </div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+              <h3>Testing & API Tools</h3>
+                <div class="skills-icons">
+                  <div class="skill">
+                    <i class="devicon-selenium-original colored"></i>
+                    <span>Selenium</span>
+                  </div>
+                  <div class="skill">
+                    <i class="devicon-postman-plain colored"></i>
+                    <span>Postman</span>
+                  </div>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+              <h3>Tools & Environment</h3>
+                <div class="skills-icons">
+                  <div class="skill">
+                    <i class="devicon-github-original colored"></i>
+                    <span>GitHub</span>
+                  </div>
+                  <div class="skill">
+                    <i class="devicon-linux-plain colored"></i>
+                    <span>Linux</span>
+                  </div>
+                  <div class="skill">
+                    <i class="devicon-vscode-plain colored"></i>
+                    <span>VS Code</span>
+                  </div>
+                  <div class="skill">
+                    <i class="devicon-eclipse-plain colored"></i>
+                    <span>Eclipse</span>
+                  </div>
+                </div>
+            </div>
+          </div>
+      </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+ 
+      <section id="projects" class="section fade-section">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+
+          <div class="projects-grid">
+
+            <!-- Project Card -->
+            <div class="project-card simple">
+              <div class="project-content">
+                <h3>FoodShare</h3>
+                <p class="tech-stack">HTML • CSS • JavaScript</p>
+                <p class="tech-description">
+                    A web platform that connects food donors with NGOs and volunteers,
+                    focused on sharing surplus food through a simple and accessible interface.
+                  </p>
+                <a href="https://github.com/deveshratan22/foodshare-platform" target="_blank" class="github-btn">
+                  <i class="devicon-github-original"></i>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+
+            <!-- Project Card -->
+            <div class="project-card simple">
+              <div class="project-content">
+                <h3>Login Automation Testing Framework</h3>
+                <p class="tech-stack"> Java • Selenium • TestNG • Maven</p>
+                <p class="tech-description">
+                    End-to-end automation framework covering login, product validation,
+                    cart flow and logout scenarios with structured test reports.
+                </p>
+                <a href="https://github.com/deveshratan22/login-automation-selenium" target="_blank" class="github-btn">
+                  <i class="devicon-github-original"></i>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+
+            <!-- Project Card -->
+            <div class="project-card simple">
+              <div class="project-content">
+                <h3>Frontend Auth System</h3>
+                <p class="tech-stack">HTML • CSS • JavaScript</p>
+                <p class="tech-description">
+                    Production-style frontend authentication system with signup and login flow,
+                    strong client-side validations and a clean, backend-ready architecture.
+                    </p>
+                <a href="https://github.com/deveshratan22/frontend-auth-system" target="_blank" class="github-btn">
+                  <i class="devicon-github-original"></i>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+        <!-- EDUCATION -->
+        <section id="education" class="section fade-section">
+          <div class="container">
+            <h2 class="section-title">Education</h2>
+
+            <div class="education-list">
+
+              <div class="education-card">
+                <span class="edu-year">2021 – 2023</span>
+                <h3>Master of Computer Applications (MCA)</h3>
+                <p class="edu-university">Chandigarh University</p>
+                <p class="edu-desc">
+                    <ul class="edu-points">
+                    <li>Advanced exposure to software development, databases, and system design concepts.</li>
+                    <li>Worked on practical assignments and projects focused on real-world problem solving.</li>
+                    </ul>
+                </p>
+              </div>
+
+              <div class="education-card">
+                <span class="edu-year">2018 – 2021</span>
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p class="edu-university">Savitribai Phule Pune University</p>
+                <p class="edu-desc">
+                    <ul class="edu-points">
+                    <li>Built a strong foundation in computer science fundamentals and programming logic.</li>
+                    <li>Developed problem-solving skills through hands-on labs and academic projects.</li>
+                    </ul>
+                </p>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+            <!-- CERTIFICATES -->
+        <section id="certificates" class="section fade-section">
+          <div class="container">
+            <h2 class="section-title">Certificates</h2>
+
+            <div class="cert-grid">
+
+              <div class="cert-item">
+                <h3>Frontend Development</h3>
+                <p>Meta</p>
+                <button class="view-cert" data-img="assets\images\FrontEnd_Development_Meta.jpg">View</button>
+              </div>
+
+              <div class="cert-item">
+                <h3>JAVA</h3>
+                <p>Coursera</p>
+                <button class="view-cert" data-img="assets\images\JAVA_Coursera.jpg">View</button>
+              </div>
+
+              <div class="cert-item">
+                <h3>ITIL® V4</h3>
+                <p>Simplilearn</p>
+                <button class="view-cert" data-img="assets\images\ITIL_V4_Simplilearn.jpg">View</button>
+              </div>
+
+              <div class="cert-item">
+                <h3>Business Communication</h3>
+                <p>HP Life</p>
+                <button class="view-cert" data-img="assets\images\Business_Communication_HP.jpg">View</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CERTIFICATE MODAL -->
+        <div id="cert-modal" class="cert-modal">
+          <div class="cert-modal-content">
+            <span class="close-modal">&times;</span>
+            <img src="" alt="Certificate Preview" id="cert-img">
+          </div>
+        </div>
+
+
+        <!-- CONTACT -->
+        <section id="contact" class="section fade-section">
+          <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+
+            <form id="contact-form" class="contact-form">
+              <input 
+                type="text" 
+                name="from_name" 
+                placeholder="What should I call you?" 
+                required 
+              />
+
+              <input 
+                type="email" 
+                name="from_email" 
+                id="email"
+                placeholder="Drop your email" 
+                required 
+              />
+
+              <textarea 
+                name="message" 
+                rows="5" 
+                placeholder="Drop a message, coffee on me ☕" 
+                required
+              ></textarea>
+
+              <button type="submit" class="btn primary">
+                Send Message
+              </button>
+
+              <p id="form-status" class="form-status"></p>
+            </form>
+          </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+          <div class="container">
+            <p>
+              © 2026 Devesh. Built with ❤️ & curiosity. Thank you for visiting.
+            </p>
+          </div>
+        </footer>
+
+
+        <!-- EmailJS CDN -->
+        <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+
+          <!-- JS -->
+          <script src="js/script.js"></script>
+  </body>
+</html>
